@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Вибір теми</title>
+    <link rel="icon" href="<%= favicon %>">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="<%= theme %>">
+    <h1>Оберіть тему</h1>
+    <form action="/theme" method="POST">
+        <select name="theme">
+            <option value="light" <%= theme === 'light' ? 'selected' : '' %>>Світла</option>
+            <option value="dark" <%= theme === 'dark' ? 'selected' : '' %>>Темна</option>
+        </select>
+        <button type="submit">Зберегти</button>
+    </form>
+    <a href="/">Назад</a>
+</body>
+</html>
